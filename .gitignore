@@ -3,4 +3,8 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
+# 分析脚本输出
+outputs/
+*.png
+
 
