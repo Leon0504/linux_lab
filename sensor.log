@@ -1,0 +1,5 @@
+[2025-12-25 10:00:01.123] INFO  ODOM  odom_tick_ok
+[2025-12-25 10:00:02.456] WARN  LIDAR scan_dropout_1_frame
+[2025-12-25 10:00:03.789] ERROR BATT  voltage_below_threshold
+[2025-12-25 10:00:04.012] ERROR IMU   accelerometer_read_timeout
+[2025-12-25 10:00:05.345] ERROR BATT  temperature_out_of_range
